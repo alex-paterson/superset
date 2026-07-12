@@ -308,6 +308,7 @@ flask-session==0.8.0
 flask-sqlalchemy==3.0.5
     # via
     #   -c requirements/base-constraint.txt
+    #   apache-superset
     #   flask-appbuilder
     #   flask-migrate
 flask-talisman==1.1.0
